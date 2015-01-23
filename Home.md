@@ -1,1 +1,4 @@
-Welcome to the stevenbenisek.github.io wiki!
+- [Content](/Content)
+- [Design](/Design)
+- [Sitemap](/Sitemap)
+- [Try](/Try)
