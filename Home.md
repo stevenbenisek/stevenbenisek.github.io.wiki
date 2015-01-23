@@ -1,4 +1,4 @@
-- [Content](/Content)
-- [Design](/Design)
-- [Sitemap](/Sitemap)
-- [Try](/Try)
+- [Content](https://github.com/stevenbenisek/stevenbenisek.github.io/wiki/Content)
+- [Design](https://github.com/stevenbenisek/stevenbenisek.github.io/wiki/Design)
+- [Sitemap](https://github.com/stevenbenisek/stevenbenisek.github.io/wiki/Sitemap)
+- [Try](https://github.com/stevenbenisek/stevenbenisek.github.io/wiki/Try)
